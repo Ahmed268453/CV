@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Mohamed – CV</title>
+<style>
+:root{--ink:#1b2430;--muted:#5b6675;--line:#d9dee5;--accent:#0f766e;--tint:#e7f3f1;--bg:#f4f6f8;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.page{max-width:850px;margin:32px auto;background:var(--paper);padding:48px 56px;border-top:6px solid var(--accent);box-shadow:0 2px 14px rgba(0,0,0,.08)}
+header h1{margin:0;font-size:2.4rem;letter-spacing:.5px}
+.role{margin:2px 0 10px;color:var(--accent);font-weight:600;font-size:1.05rem}
+.contact{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--muted);font-size:.9rem}
+.contact a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--muted)}
+.contact a:hover{color:var(--accent)}
+h2{font-size:1rem;margin:30px 0 10px;padding-bottom:5px;border-bottom:2px solid var(--line);color:var(--accent);letter-spacing:.4px}
+p{margin:0 0 8px}
+.skills{display:grid;grid-template-columns:150px 1fr;gap:8px 16px;font-size:.93rem}
+.skills dt{font-weight:600}
+.skills dd{margin:0}
+.chip{display:inline-block;background:var(--tint);color:#0b4f49;border-radius:4px;padding:1px 8px;margin:2px 4px 2px 0;font-size:.85rem}
+.job{margin-bottom:18px}
+.job h3{margin:0;font-size:1.02rem}
+.meta{color:var(--muted);font-size:.88rem;margin-bottom:6px}
+ul{margin:6px 0 0;padding-left:20px}
+li{margin-bottom:4px}
+.stats{display:flex;gap:12px;margin:10px 0 12px;flex-wrap:wrap}
+.stat{flex:1;min-width:120px;border:1px solid var(--line);border-left:4px solid var(--accent);padding:8px 12px;border-radius:4px}
+.stat b{display:block;font-size:1.25rem;color:var(--accent)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.small li{margin-bottom:2px;font-size:.92rem}
+.edu{display:flex;justify-content:space-between;flex-wrap:wrap}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:640px){.page{padding:28px 20px;margin:0}.skills{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+@media print{body{background:#fff}.page{box-shadow:none;margin:0;padding:24px 32px}.job{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+  <h1>Ahmed Mohamed</h1>
+  <div class="role">Aspiring Penetration Tester &amp; Red Team Operator</div>
+  <div class="contact">
+    <span>Cairo, Egypt</span>
+    <a href="mailto:ahmed.sw404@gmail.com">ahmed.sw404@gmail.com</a>
+    <a href="https://linkedin.com/in/ahmed-mohamed-163144347">linkedin.com/in/ahmed-mohamed-163144347</a>
+    <a href="https://github.com/Ahmad-Mobarak/Red-Team-Operations">github.com/Ahmad-Mobarak/Red-Team-Operations</a>
+  </div>
+</header>
+
+<section>
+  <h2>Professional Summary</h2>
+  <p>Computer Science student and aspiring penetration tester with hands-on experience simulating full adversary attack chains against Active Directory and network infrastructure. Practical skills in vulnerability assessment, network reconnaissance, exploitation and post-exploitation, with all findings mapped to MITRE ATT&amp;CK. Comfortable with Nmap, Burp Suite, Metasploit, Impacket and CrackMapExec, and experienced in documenting engagements in professional technical and executive-level reports. Seeking an entry-level Penetration Testing or Red Team role.</p>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+  <dl class="skills">
+    <dt>Offensive Security</dt>
+    <dd>Penetration testing, red team operations, vulnerability assessment, Active Directory attacks (Kerberoasting, password spraying, lateral movement), post-exploitation, privilege escalation</dd>
+    <dt>Tools</dt>
+    <dd><span class="chip">Nmap</span><span class="chip">Metasploit</span><span class="chip">Burp Suite</span><span class="chip">CrackMapExec</span><span class="chip">Impacket (PsExec, secretsdump)</span><span class="chip">BloodHound</span><span class="chip">Hashcat</span><span class="chip">Wireshark</span><span class="chip">Gobuster</span><span class="chip">Nikto</span><span class="chip">Proxychains</span><span class="chip">Mimikatz</span></dd>
+    <dt>Frameworks &amp; Standards</dt>
+    <dd>MITRE ATT&amp;CK, Lockheed Martin Cyber Kill Chain, NIST SP 800-115, PTES</dd>
+    <dt>Networking &amp; Systems</dt>
+    <dd>TCP/IP, OSI model, network segmentation, VPN overlay networks, Windows Server / Active Directory administration, Linux system administration, Kali Linux</dd>
+    <dt>Programming</dt>
+    <dd>Python, Bash, C++, Java, SQL</dd>
+    <dt>Fundamentals</dt>
+    <dd>CIA triad, threat modeling, secure coding principles, database security (MySQL)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Key Projects</h2>
+  <div class="job">
+    <h3>Red Team Operations: Simulated Corporate Attack Chain (2026)</h3>
+    <div class="meta">Graduation Project, DEPI (Digital Egypt Pioneers Initiative), Vulnerability Analyst &amp; Penetration Tester Track | Team of 4</div>
+    <div class="stats">
+      <div class="stat"><b>4</b><span>kill-chain phases</span></div>
+      <div class="stat"><b>11+</b><span>exposed services found</span></div>
+      <div class="stat"><b>100%</b><span>Kerberoast crack rate</span></div>
+      <div class="stat"><b>Full</b><span>domain compromise</span></div>
+    </div>
+    <ul>
+      <li>Planned and executed a full end-to-end red team engagement against an isolated, segmented corporate network (external DMZ, internal Active Directory domain), modeling a real-world APT kill chain across four phases: reconnaissance, initial access, lateral movement and domain compromise.</li>
+      <li>Performed network and web reconnaissance using Nmap, Gobuster, Nikto and OSINT tooling (theHarvester, Maltego), identifying 11+ exposed services and multiple vulnerable web applications on external targets.</li>
+      <li>Gained initial access via manual SQL injection against a vulnerable web application, extracted credentials and escalated to root privileges via SSH.</li>
+      <li>Compromised the Active Directory domain through password spraying and Kerberoasting, cracking service account credentials offline with Hashcat (mode 13100, 100% success rate).</li>
+      <li>Achieved full domain compromise using Impacket PsExec and secretsdump over a pivoted Proxychains connection, obtaining NT AUTHORITY\SYSTEM and extracting the complete NTDS.dit credential database.</li>
+      <li>Mapped every technique to MITRE ATT&amp;CK and delivered technical and executive-level reports plus a prioritized remediation roadmap, following NIST SP 800-115 and PTES methodology.</li>
+      <li>Repository: <a href="https://github.com/Ahmad-Mobarak/Red-Team-Operations">github.com/Ahmad-Mobarak/Red-Team-Operations</a></li>
+    </ul>
+  </div>
+  <div class="job">
+    <h3>Network Firewall Script <span class="chip">Python</span></h3>
+    <ul><li>Built a rule-based packet filtering and port-blocking tool implementing traffic inspection logic to demonstrate network protocol and threat mitigation concepts.</li></ul>
+  </div>
+  <div class="job">
+    <h3>Gym Management System <span class="chip">Java</span><span class="chip">MySQL</span></h3>
+    <ul><li>Designed a GUI application to manage memberships, attendance tracking and trainer assignments, implementing role-based access control and input validation for data security.</li></ul>
+  </div>
+  <div class="job">
+    <h3>Bank Management System <span class="chip">C++</span></h3>
+    <ul><li>Developed a console-based, multi-user banking system supporting deposits, withdrawals and balance management using object-oriented design for modularity and maintainability.</li></ul>
+  </div>
+  <div class="job">
+    <h3>Hotel Management System <span class="chip">C++</span></h3>
+    <ul><li>Built a reservation and room management system with check-in/check-out workflows, automated billing and data structures for efficient record management.</li></ul>
+  </div>
+</section>
+
+<div class="two">
+  <section>
+    <h2>Certifications &amp; Training</h2>
+    <ul class="small">
+      <li>Cybersecurity Fundamentals, IBM SkillsBuild</li>
+      <li>Introduction to Cybersecurity, Edraak</li>
+      <li>Cybersecurity Basics, Edraak</li>
+      <li>Introduction to Network Security, Mahara Tech</li>
+      <li>Computer Network Fundamentals, Mahara Tech</li>
+      <li>Linux 101, Sater</li>
+      <li>Command Line 101, Sater</li>
+      <li>Python Basics, Mahara Tech</li>
+    </ul>
+  </section>
+  <div>
+    <section>
+      <h2>Education</h2>
+      <p><b>Bachelor of Computer Science</b><br>Egyptian Russian University<br><span style="color:var(--muted)">Expected 2027</span></p>
+    </section>
+    <section>
+      <h2>Languages</h2>
+      <p>Arabic (Native)<br>English (Proficient)<br>Russian (Beginner)</p>
+    </section>
+  </div>
+</div>
+</main>
+</body>
+</html>
